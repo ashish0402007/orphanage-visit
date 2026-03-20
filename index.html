@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Orphanage Visit</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+* {margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body {scroll-behavior:smooth;}
+
+/* Navbar */
+nav {
+  display:flex;justify-content:space-between;
+  padding:15px 40px;
+  background:rgba(0,0,0,0.7);
+  color:white;position:fixed;width:100%;
+  backdrop-filter:blur(10px);z-index:1000;
+}
+nav ul {display:flex;gap:20px;list-style:none;}
+nav a {color:white;text-decoration:none;}
+nav a:hover {color:#00f2fe;}
+
+/* Hero */
+.hero {
+  height:100vh;
+  background:linear-gradient(135deg,#4facfe,#00f2fe);
+  display:flex;align-items:center;justify-content:center;
+  text-align:center;color:white;
+}
+.hero h1 {font-size:3rem;}
+.hero button {
+  margin-top:20px;padding:12px 25px;
+  border:none;border-radius:25px;
+  cursor:pointer;
+}
+
+/* Section */
+section {padding:80px 20px;text-align:center;}
+
+/* Cards */
+.card {
+  background:rgba(255,255,255,0.2);
+  backdrop-filter:blur(10px);
+  border-radius:15px;padding:20px;
+  margin:10px;transition:0.4s;
+}
+.card:hover {transform:translateY(-10px);}
+
+/* Gallery */
+.gallery {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+.gallery img {
+  width:100%;height:200px;
+  object-fit:cover;border-radius:15px;
+  transition:0.4s;
+}
+.gallery img:hover {transform:scale(1.1);}
+
+/* Video */
+.video iframe {
+  width:90%;height:400px;border-radius:15px;
+}
+
+/* Team */
+.team {display:flex;flex-wrap:wrap;justify-content:center;}
+
+/* Donation */
+.donation {
+  background:#4facfe;color:white;
+  padding:40px;border-radius:15px;
+}
+.donation button {
+  padding:10px 20px;border:none;
+  border-radius:10px;background:white;
+  cursor:pointer;
+}
+
+/* Blog */
+.blog-container {
+  display:flex;
+  justify-content:center;
+}
+.blog-card {
+  width:90%;
+  padding:25px;
+  border-radius:15px;
+  background:rgba(255,255,255,0.2);
+  backdrop-filter:blur(10px);
+  text-align:left;
+  line-height:1.7;
+}
+
+/* Contact */
+.contact input, .contact textarea {
+  width:80%;padding:10px;margin:10px;
+  border-radius:10px;border:none;
+}
+.contact button {
+  padding:10px 20px;border:none;
+  background:#4facfe;color:white;
+  border-radius:10px;
+}
+
+/* Footer */
+footer {background:black;color:white;padding:20px;}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h2>Our Visit</h2>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#video">Video</a></li>
+    <li><a href="#team">Team</a></li>
+    <li><a href="#donate">Donate</a></li>
+    <li><a href="#blog">Blog</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- Hero -->
+<section id="home" class="hero">
+  <div>
+    <h1>Orphanage Visit</h1>
+    <p>Spreading Love & Happiness ❤️</p>
+    <button onclick="scrollToSection('about')">Explore</button>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about">
+  <h2>About the Orphanage</h2>
+  <div class="card">
+    <p>
+      Established in 2010 and registered in 2012. Managed by 6 volunteers,
+      supporting children aged 5–12 with care, education, and love.
+    </p>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section id="gallery">
+  <h2>Gallery</h2>
+  <div class="gallery">
+    <img src="img1.jpg">
+    <img src="img2.jpg">
+    <img src="img3.jpg">
+    <img src="img4.jpg">
+  </div>
+</section>
+
+<!-- Video -->
+<section id="video">
+  <h2>Visit Video</h2>
+  <div class="video">
+    <iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe>
+  </div>
+</section>
+
+<!-- Team -->
+<section id="team">
+  <h2>Our Team</h2>
+  <div class="team">
+    <div class="card">Ashish</div>
+    <div class="card">Member 2</div>
+    <div class="card">Member 3</div>
+  </div>
+</section>
+
+<!-- Donation -->
+<section id="donate">
+  <h2>Support the Cause</h2>
+  <div class="donation">
+    <p>Your small help can bring big smiles 😊</p>
+    <button onclick="donate()">Donate Now</button>
+  </div>
+</section>
+
+<!-- Blog -->
+<section id="blog">
+  <h2>Our Blog</h2>
+  <div class="blog-container">
+
+    <div class="blog-card">
+      <p style="text-align:center; color:gray;">Published on: March 2026 | By: Ashish & Team</p>
+
+      <h2 style="text-align:center;">A Day That Changed Us: Our Visit to an Orphanage</h2>
+
+      <p>
+        When we first decided to visit an orphanage, we expected to spend a meaningful day contributing to society. 
+        However, what we experienced was far beyond our expectations—it was a day filled with emotions, learning, 
+        and unforgettable memories.
+      </p>
+
+      <h3>🌿 A Warm Beginning</h3>
+      <p>
+        As we stepped into the orphanage, we were greeted with smiles that instantly made us feel welcome. 
+        The environment was simple, yet filled with warmth and positivity. Established in 2010 and officially 
+        registered in 2012, the orphanage has been a safe haven for children aged between 5 to 12 years.
+      </p>
+
+      <h3>👧👦 Meeting the Children</h3>
+      <p>
+        The moment we interacted with the children, we realized how full of life they were. Their energy, 
+        curiosity, and innocence were truly inspiring. Despite the challenges they have faced, their ability 
+        to smile and enjoy the smallest moments was a lesson in itself.
+      </p>
+
+      <p>
+        We spent time talking, playing games, and engaging in small learning activities. What stood out the most 
+        was their enthusiasm—whether it was answering a simple question or playing a game, they gave their 100%.
+      </p>
+
+      <h3>🎨 Moments of Joy</h3>
+      <p>
+        We organized a few fun activities to make the day enjoyable for them. From laughter-filled games to 
+        storytelling sessions, every moment was filled with happiness. These small efforts created an atmosphere 
+        of joy that we will always cherish.
+      </p>
+
+      <h3>🤝 The People Behind the Care</h3>
+      <p>
+        The orphanage is supported by six dedicated volunteers who work tirelessly to provide a better life 
+        for these children. Their commitment and compassion were truly admirable.
+      </p>
+
+      <h3>💡 Lessons We Learned</h3>
+      <ul>
+        <li>Happiness does not depend on material things</li>
+        <li>Kindness and compassion can make a big difference</li>
+        <li>Every child deserves love, care, and opportunities</li>
+      </ul>
+
+      <h3>❤️ Why Support Matters</h3>
+      <p>
+        Orphanages play a crucial role in shaping the future of children who lack family support.
+      </p>
+
+      <h3>🌟 A Message to Everyone</h3>
+      <p>
+        We encourage everyone to take a step forward and contribute in any way they can.
+      </p>
+
+      <h3>🙏 Conclusion</h3>
+      <p>
+        It was a day that reminded us of the true essence of humanity.
+      </p>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="contact">
+  <h2>Contact Us</h2>
+  <input type="text" placeholder="Name"><br>
+  <input type="email" placeholder="Email"><br>
+  <textarea placeholder="Message"></textarea><br>
+  <button onclick="submitForm()">Send</button>
+</section>
+
+<footer>
+  <p>Made with ❤️ by our team</p>
+</footer>
+
+<script>
+function scrollToSection(id){
+  document.getElementById(id).scrollIntoView({behavior:"smooth"});
+}
+function donate(){
+  alert("Redirecting to donation page...");
+}
+function submitForm(){
+  alert("Message Sent Successfully!");
+}
+</script>
+
+</body>
+</html>
